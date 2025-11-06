@@ -1,0 +1,15 @@
+# Program to find running sum of a list
+
+def running_sum(nums):
+    result = []
+    total = 0
+    for n in nums:
+        total += n
+        result.append(total)
+    return result
+
+# Input from user
+numbers = list(map(int, input("Enter numbers separated by space: ").split()))
+
+# Output
+print("Running Sum:", running_sum(numbers))
